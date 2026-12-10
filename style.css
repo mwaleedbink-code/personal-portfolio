@@ -34,3 +34,8 @@ footer{text-align:center;padding:28px 20px 40px;color:#5b7a92}
   .hero-buttons{justify-content:center}section{padding:28px 22px}
   nav{justify-content:center}.nav-links{justify-content:center}
 }
+.project-year{float:right;color:#2e86ab;font-weight:700}
+.points-label{font-weight:700;color:#1f3a5f;margin-bottom:4px}
+.points{columns:2;column-gap:28px;margin:0;padding-left:20px;color:#33475b}
+.points li{margin:3px 0;break-inside:avoid}
+@media(max-width:640px){.points{columns:1}}
